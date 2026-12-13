@@ -1,0 +1,80 @@
+SUMMARY views=361 text=61 special=9
+--- SCROLL ---
+JXPagerMainTableView [0,0 375x667] offset=0,0 content=375x668
+JXPagerListContainerCollectionView [0,0 375x667] offset=375,0 content=1125x667
+UITableView [0,0 375x667] offset=0,-64 content=375x2781
+SOSquareTimelinePicsView [0,348 375x154] offset=0,0 content=375x154
+UICollectionView [68,514 284x24] offset=0,0 content=186x24
+JXCategoryCollectionView [102,22 170x40] offset=0,0 content=170x40
+--- SPECIAL ---
+SOIntrinsicSizeLabel [277,654 54x24] len=2 < SORightSpaceView[269,636 106x60] < SOPostCommonTopProfileView[0,636 375x60] < UITableViewCellContentView[0,636 375x176] < SOSquareTimelineCell[0,636 375x176]
+UILabel [96,760 74x24] len=2 id=chatBtn < SOInteractionChatItemView[68,760 102x24] < SOInteractionSquareComponentView[0,754 375x36] < SOSquareTimelineNewToolbarView[0,754 375x36] < UITableViewCellContentView[0,636 375x176]
+SOIntrinsicSizeLabel [277,258 54x24] len=2 < SORightSpaceView[269,240 106x60] < SOPostCommonTopProfileView[0,240 375x60] < UITableViewCellContentView[0,240 375x396] < SOSquareTimelineCell[0,240 375x396]
+UILabel [96,584 74x24] len=2 id=chatBtn < SOInteractionChatItemView[68,584 102x24] < SOInteractionSquareComponentView[0,578 375x36] < SOSquareTimelineNewToolbarView[0,578 375x36] < UITableViewCellContentView[0,240 375x396]
+UILabel [94,517 80x18] len=7 < UIView[68,514 186x24] < SOCommonAnchorCell[68,514 186x24] < UICollectionView[68,514 284x24] < SOCommonAnchorContainer[68,502 284x36]
+SOIntrinsicSizeLabel [277,82 54x24] len=2 < SORightSpaceView[269,64 106x60] < SOPostCommonTopProfileView[0,64 375x60] < UITableViewCellContentView[0,64 375x176] < SOSquareTimelineCell[0,64 375x176]
+UILabel [96,188 74x24] len=2 id=chatBtn < SOInteractionChatItemView[68,188 102x24] < SOInteractionSquareComponentView[0,182 375x36] < SOSquareTimelineNewToolbarView[0,182 375x36] < UITableViewCellContentView[0,64 375x176]
+UILabel [118,31 32x22] len=2 < UIStackView[118,31 32x22] < UIView[118,22 32x40] < JXCategorySquareTitleImageCell[118,22 32x40] < JXCategoryCollectionView[102,22 170x40]
+UILabel [95,618 35x49] len=2 < SOFrameRemain.SOTabItemView25[75,618 75x49] < SOFrameRemain.SOTabBar25[0,618 375x49] < UILayoutContainerView[0,0 375x667] < MMDrawerCenterContainerView[0,0 375x667]
+--- NODES ---
+SOBasicLabelStackSubView [68,670 32x18] len=3
+SOIntrinsicSizeLabel [277,654 54x24] len=2
+SOIntrinsicSizeImgView [335,651 30x30] id=ugc_post_card_more
+SOInteractionChatItemView [68,760 102x24] id=chatBtn
+UIImageView [68,760 24x24] id=square_icon_home_chat
+UILabel [96,760 74x24] len=2 id=chatBtn
+SOInteractionLikeItemView [213,760 72x24] id=likedBtn
+UIImageView [213,760 24x24] id=square_icon_home_like
+UILabel [241,760 44x24] len=1 id=likedBtn
+SOInteractionCommitView [293,760 72x24] id=commentBtn
+UILabel [321,760 44x24] len=3 id=commentBtn
+SOBasicLabelStackSubView [68,274 29x18] len=3
+SOIntrinsicSizeLabel [277,258 54x24] len=2
+SOIntrinsicSizeImgView [335,255 30x30] id=ugc_post_card_more
+UIImageView [75,365 14x14] id=livephoto_icon
+UIButton [318,479 36x17] len=2
+UIImageView [322,481 12x12] id=pic_stack
+UIButtonLabel [335,479 13x17] len=2
+UIImageView [222,365 14x14] id=livephoto_icon
+SOInteractionChatItemView [68,584 102x24] id=chatBtn
+UIImageView [68,584 24x24] id=square_icon_home_chat
+UILabel [96,584 74x24] len=2 id=chatBtn
+SOInteractionLikeItemView [213,584 72x24] id=likedBtn
+UIImageView [213,584 24x24] id=square_icon_home_like
+UILabel [241,584 44x24] len=2 id=likedBtn
+SOInteractionCommitView [293,584 72x24] id=commentBtn
+UILabel [321,584 44x24] len=1 id=commentBtn
+UILabel [94,517 80x18] len=7
+UILabel [184,517 52x18] len=4
+UIImageView [236,520 12x12] id=feed_icon_tag_into
+SOIntrinsicSizeImgView [68,551 14x16] id=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SORemoteResources/locationAndTag/fce4707bc24c8fefe0d228992c69cdd5___addr_icon_home.png
+UILabel [84,550 39x18] len=3
+SOBasicLabelStackSubView [68,98 51x18] len=5
+SOIntrinsicSizeLabel [277,82 54x24] len=2
+SOIntrinsicSizeImgView [335,79 30x30] id=ugc_post_card_more
+SOInteractionChatItemView [68,188 102x24] id=chatBtn
+UIImageView [68,188 24x24] id=square_icon_home_chat
+UILabel [96,188 74x24] len=2 id=chatBtn
+SOInteractionLikeItemView [213,188 72x24] id=likedBtn
+UIImageView [213,188 24x24] id=square_icon_home_like
+UILabel [241,188 44x24] len=1 id=likedBtn
+SOInteractionCommitView [293,188 72x24] id=commentBtn
+UILabel [321,188 44x24] len=3 id=commentBtn
+UIImageView [315,528 50x50] id=noticeBell_icon
+UILabel [342,535 16x16] len=1
+UILabel [321,544 32x12] len=8
+UIImageView [330,565 14x14] id=new_user_task_close
+UIImageView [0,0 375x64] id=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SORemoteResources/mainsquare_resource/5f5e6950b597bfdd77ca36fc088f59ef___square_nav_bg.png
+UIImageView [12,27 30x30] id=glass_square_menu
+UIImageView [294,27 30x30] id=glass_square_music
+UIImageView [333,27 30x30] id=glass_square_search
+UILabel [118,31 32x22] len=2
+UILabel [172,31 32x22] len=2
+UILabel [226,31 32x22] len=2
+UILabel [21,618 33x49] len=2
+UILabel [95,618 35x49] len=2
+UILabel [122,624 16x16] len=1
+UIImageView [164,620 46x46] id=tabbar_publish
+UILabel [246,618 33x49] len=2
+UILabel [271,624 22x16] len=2
+UILabel [330,618 16x49] len=1
