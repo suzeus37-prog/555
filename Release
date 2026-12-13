@@ -1,0 +1,13 @@
+Origin: soulauto
+Label: SoulLike
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: SoulLike repo
+MD5Sum:
+ a3c0a8c978bf60a3cefc6b09123bb2ca 362 Packages
+SHA256:
+ 76ecbae867c2c68eb5943108bdf4bec2b36f6f8ecbc76ebbcb443cd576e314f1 362 Packages
+

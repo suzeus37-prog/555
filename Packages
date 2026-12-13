@@ -1,0 +1,12 @@
+Package: com.soulauto.soullike
+Name: SoulLike
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Description: Soul 广场自动点赞/关注插件（注入 Soul，RootHide 根less）
+Maintainer: soulauto
+Author: soulauto
+Section: Utilities
+Filename: ./SoulLike_0.3.0.deb
+Size: 51624
+SHA256: 06f51c5bba7d0fbfe2f9b13c495c759d09ceec02b653f5dd41e40d4e916f4dbd
+
