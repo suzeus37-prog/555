@@ -1,0 +1,70 @@
+=== SoulLike LOG v0.8 ===
+[17:16:35] === SoulLike v0.8 载入 ===
+[17:16:35] bundle=com.soulapp.cn pid=97300
+[17:16:37] SoulLike 注入成功，面板已显示
+[17:16:37] iPhone18,4 / iOS 27.0.1 / uid=501
+bundle=com.soulapp.cn
+home=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D
+可写/var/mobile/Library=0  可读应用容器=0
+权限 hid派发=0 hid监听=0 渲染服务=0 无沙盒=0 无障碍=0
+日志: /var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SoulLike/soullike.log
+[17:16:44] 自动点赞开始 sender=0x8000000000000000
+[17:16:44] 第1屏 可用点赞=1（控件数=2 off=-64）
+[17:16:44]   目标 x=225 y=230 cy=154 文字=9 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[17:16:45] 点赞✓ y=154 计数 9→10 红心=0→0 方式=tapGestureAction（共1条）
+[17:16:47] 翻屏 off=-64→470 目标=470 控件=UITableView
+[17:16:47] 第2屏 可用点赞=2（控件数=4 off=470）
+[17:16:47] 点赞✓ y=619 计数 162→163 红心=0→0 方式=tapGestureAction（共2条）
+[17:16:48] 点赞✓ y=817 计数 1→2 红心=0→0 方式=tapGestureAction（共3条）
+[17:16:50] 翻屏 off=470→1003 目标=1003 控件=UITableView
+[17:16:50] 第3屏 可用点赞=2（控件数=5 off=1003）
+[17:16:51] 点赞✓ y=1174 计数 3→4 红心=0→0 方式=tapGestureAction（共4条）
+[17:16:52] 点赞✓ y=1434 计数 10→11 红心=0→0 方式=tapGestureAction（共5条）
+[17:16:53] 翻屏 off=1003→1536 目标=1537 控件=UITableView
+[17:16:53] 第4屏 可用点赞=1（控件数=5 off=1536）
+[17:16:54] 点赞✓ y=1794 计数 1→2 红心=0→0 方式=tapGestureAction（共6条）
+[17:16:56] 翻屏 off=1536→2070 目标=2070 控件=UITableView
+[17:16:56] 第5屏 可用点赞=2（控件数=5 off=2070）
+[17:16:56] 点赞✓ y=2171 计数 7→8 红心=0→0 方式=tapGestureAction（共7条）
+[17:16:57] 点赞✓ y=2501 计数 9→10 红心=0→0 方式=tapGestureAction（共8条）
+[17:16:59] 翻屏 off=2070→2604 目标=2604 控件=UITableView
+[17:16:59] 第6屏 可用点赞=2（控件数=6 off=2604）
+[17:17:00] 点赞✓ y=2701 计数 6→7 红心=0→0 方式=tapGestureAction（共9条）
+[17:17:01] 点赞✓ y=3088 计数 9→10 红心=0→0 方式=tapGestureAction（共10条）
+[17:17:02] 翻屏 off=2604→3137 目标=3137 控件=UITableView
+[17:17:02] 第7屏 可用点赞=2（控件数=7 off=3137）
+[17:17:03] 点赞✓ y=3264 计数 4→5 红心=0→0 方式=tapGestureAction（共11条）
+[17:17:04] 点赞✓ y=3708 计数 27→28 红心=0→0 方式=tapGestureAction（共12条）
+[17:17:06] 翻屏 off=3137→3670 目标=3671 控件=UITableView
+[17:17:06] 第8屏 可用点赞=1（控件数=7 off=3670）
+[17:17:07] 点赞✓ y=3908 计数 5→6 红心=0→0 方式=tapGestureAction（共13条）
+[17:17:08] 翻屏 off=3670→4204 目标=4204 控件=UITableView
+[17:17:08] 第9屏 可用点赞=1（控件数=7 off=4204）
+[17:17:09] 点赞✓ y=4427 计数 3→4 红心=0→0 方式=tapGestureAction（共14条）
+[17:17:11] 翻屏 off=4204→4738 目标=4738 控件=UITableView
+[17:17:11] 第10屏 可用点赞=1（控件数=7 off=4738）
+[17:17:11] 点赞✓ y=4964 计数 6→7 红心=0→0 方式=tapGestureAction（共15条）
+[17:17:13] 翻屏 off=4738→5271 目标=5271 控件=UITableView
+[17:17:13] 第11屏 可用点赞=2（控件数=7 off=5271）
+[17:17:14] 点赞✓ y=5405 计数 13→14 红心=0→0 方式=tapGestureAction（共16条）
+[17:17:15] 点赞✓ y=5741 计数 79→80 红心=0→0 方式=tapGestureAction（共17条）
+[17:17:16] 翻屏 off=5271→5804 目标=5805 控件=UITableView
+[17:17:16] 第12屏 可用点赞=2（控件数=7 off=5804）
+[17:17:17] 点赞✓ y=5917 计数 1→2 红心=0→0 方式=tapGestureAction（共18条）
+[17:17:18] 点赞✓ y=6271 计数 21→22 红心=0→0 方式=tapGestureAction（共19条）
+[17:17:20] 翻屏 off=5804→6338 目标=6338 控件=UITableView
+[17:17:20] 第13屏 可用点赞=1（控件数=7 off=6338）
+[17:17:20] 点赞✓ y=6766 计数 5→6 红心=0→0 方式=tapGestureAction（共20条）
+[17:17:22] 翻屏 off=6338→6872 目标=6872 控件=UITableView
+[17:17:22] 第14屏 可用点赞=1（控件数=7 off=6872）
+[17:17:23] 点赞✓ y=7283 计数 64→65 红心=0→0 方式=tapGestureAction（共21条）
+[17:17:24] 翻屏 off=6872→7405 目标=7405 控件=UITableView
+[17:17:24] 第15屏 可用点赞=1（控件数=7 off=7405）
+[17:17:25] 点赞✓ y=7748 计数 4→5 红心=0→0 方式=tapGestureAction（共22条）
+[17:17:27] 翻屏 off=7405→7938 目标=7939 控件=UITableView
+[17:17:27] 第16屏 可用点赞=2（控件数=7 off=7938）
+[17:17:28] 点赞✓ y=8168 计数 5→6 红心=0→0 方式=tapGestureAction（共23条）
+[17:17:28] 点赞✓ y=8392 计数 49→50 红心=0→0 方式=tapGestureAction（共24条）
+[17:17:29] 已请求停止自动点赞
+[17:17:30] 翻屏 off=7938→8472 目标=8472 控件=UITableView
+[17:17:30] 自动点赞结束，共点赞 24 条
