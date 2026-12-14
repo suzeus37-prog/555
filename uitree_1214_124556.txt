@@ -1,0 +1,37 @@
+=== SoulLike LOG v0.19 ===
+[12:45:21] === SoulLike v0.19 载入 ===
+[12:45:21] 卡密：未设置 → 先打开 SoulLike3 输入卡密，再来点『自动点赞』
+[12:45:21] bundle=com.soulapp.cn pid=7333
+[12:45:22] SoulLike 注入成功，面板已显示
+[12:45:22] iPhone18,2 / iOS 27.2 / uid=501
+bundle=com.soulapp.cn
+home=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D
+可写/var/mobile/Library=0  可读应用容器=0
+权限 hid派发=0 hid监听=0 渲染服务=0 无沙盒=0 无障碍=0
+日志: /var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SoulLike/soullike.log
+[12:45:28] 从 SoulLike3 取到卡密，开始验证…
+[12:45:28] 卡密通过：天卡 到期 12-15 10:51
+[12:45:28] 自动点赞开始 sender=0x8000000000000000
+[12:45:28] 第1屏 可用点赞=1（控件数=2 off=-64）
+[12:45:28]   目标 x=225 y=224 cy=148 文字=3 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[12:45:28]     ivars item=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:45:28]     up0 SOInteractionLikeItemView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction: ivars=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:45:28]     up1 SOInteractionSquareComponentView 方法=like ivars=-
+[12:45:28]     up2 SOSquareTimelineNewToolbarView 方法=toolDataForLike,likeView,setLikeView:,like ivars=_cell=SOSquareTimelineCell,_toolBarComponentView=SOInteractionSquareComponentView,_timeLineLayout=SOSquareTimelineLayout
+[12:45:28]     up3 UITableViewCellContentView 方法=- ivars=-
+[12:45:28]     cell=SOSquareTimelineCell ivars=_profileView=SOSquareTimelineProfileView,_topNewProfileView=SOPostCommonTopProfileView,_userListView=SATagSquareUserListView,_textView=SOSquareTimelineTextView,_toolCoverBtn=UIButton,_toolBarNewView=SOSquareTimelineNewToolbarView,_aiRegulationView=SOUGCBaseUI.AIGCRegulationView,_bgTopImageView=UIImageView,_longPressGuide=UIImageView,_layout=SOSquareTimelineLayout,_delegate=SoulSquareMainRecommandViewController,_topLineView=UIView,_topBackGroundView=UIImageView,_bottomBackGroundView=UIImageView,_longGesture=UILongPressGestureRecognizer,_backgroundTap=UITapGestureRecognizer,_relationLine=UIView
+[12:45:28]     toolbar=SOSquareTimelineNewToolbarView 响应like=1 响应toolDataForLike=1
+[12:45:28]     postAsync 签名=v @ : @ B @ @
+[12:45:28]     toolDataForLike → SOInteractionModuleComponentData ivars=_post=SOPost,_tapBlock=__NSMallocBlock__,_longPressBlock=__NSMallocBlock__
+[12:45:28]     delegate=SoulSquareMainRecommandViewController 方法=eventTracking_postReeditClicked,cell:didClickImageAtIndex:,cell:didClickVideoAtIndex:,cellDidClick:,highlightMomentCardCellDidTapAvatar:layout:,highlightMomentCardCellDidTapContent:layout:,highlightMomentCardCellDidTapJoin:layout:,highlightMomentCardCellDidTapMedia:layout:,highlightMomentCardCellDidTapNickName:layout:,openGameCard:layout:clickPosition:
+[12:45:28]     layout=SOSquareTimelineLayout ivars=_post=SOPost,_inlineSearchSession=SOInlineSearchPageSession,_config=SOUGCBaseUI.SOSquarePostCellConfig,_profileLayout=SOSquareTimeLineProfileViewLayout,_profileNewLayout=SOPostCommonTopProfileViewLayout,_mixtureAudioLayout=SOSquareAVMixtureViewLayout,_answerViewLayout=SOSquareTimelineAnswerViewLayout,_textViewLayout=SOSquareTimelineTextViewLayout,_aiRegulationLayout=SOUGCBaseUI.AIGCRegulationViewLayout,_chatConfigLayout=SOSquareRecommadConfigViewLayout,_riskContainerLayout=SORiskWarningContainerLayout,_topLayout=SOSquareTopViewLayout,_gudieTopViewLayout=SOSquareGudieTopViewLayout,_questionAnswerLayout=SOQuestionAnswerCardContainerLayout
+[12:45:29] 点赞✓ y=148 计数 3→4 红心=0→0 方式=toolbar.like（共1条）
+[12:45:31] ✓ y=148 2.2s 后计数仍为 4（服务端已接受）
+[12:45:33] 翻屏 off=-64→470 目标=470 控件=UITableView
+[12:45:33] 第2屏 可用点赞=2（控件数=4 off=470）
+[12:45:34] 点赞✓ y=667 计数 38→39 红心=0→0 方式=toolbar.like（共2条）
+[12:45:36] ✓ y=667 2.2s 后计数仍为 39（服务端已接受）
+[12:45:37] 点赞✓ y=843 计数 10→11 红心=0→0 方式=toolbar.like（共3条）
+[12:45:38] 已请求停止自动点赞
+[12:45:39] 翻屏 off=470→1003 目标=1003 控件=UITableView
+[12:45:39] 自动点赞结束，共点赞 3 条
