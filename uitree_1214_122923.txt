@@ -1,0 +1,58 @@
+=== SoulLike LOG v0.16 ===
+[12:28:49] === SoulLike v0.16 载入 ===
+[12:28:49] 卡密：未设置 → 先打开 SoulLike3 输入卡密，再来点『自动点赞』
+[12:28:49] bundle=com.soulapp.cn pid=4247
+[12:28:50] SoulLike 注入成功，面板已显示
+[12:28:50] iPhone18,2 / iOS 27.2 / uid=501
+bundle=com.soulapp.cn
+home=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D
+可写/var/mobile/Library=0  可读应用容器=0
+权限 hid派发=0 hid监听=0 渲染服务=0 无沙盒=0 无障碍=0
+日志: /var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SoulLike/soullike.log
+[12:28:56] 从 SoulLike3 取到卡密，开始验证…
+[12:28:56] 卡密通过：天卡 到期 12-15 10:51
+[12:28:56] 自动点赞开始 sender=0x8000000000000000
+[12:28:56] 第1屏 可用点赞=1（控件数=2 off=-64）
+[12:28:56]   目标 x=225 y=543 cy=467 文字=108 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[12:28:56]     ivars item=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:28:56]     up0 SOInteractionLikeItemView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction: ivars=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:28:56]     up1 SOInteractionSquareComponentView 方法=like ivars=-
+[12:28:56]     up2 SOSquareTimelineNewToolbarView 方法=toolDataForLike,likeView,setLikeView:,like ivars=_cell=SOSquareTimelineCell,_toolBarComponentView=SOInteractionSquareComponentView,_timeLineLayout=SOSquareTimelineLayout
+[12:28:56]     up3 UITableViewCellContentView 方法=- ivars=-
+[12:28:56]     cell=SOSquareTimelineCell ivars=_profileView=SOSquareTimelineProfileView,_topNewProfileView=SOPostCommonTopProfileView,_userListView=SATagSquareUserListView,_mediaView=SOSquareTimelinePicsView,_textView=SOSquareTimelineTextView,_locationView=SOPostLocationStackView,_toolCoverBtn=UIButton,_toolBarNewView=SOSquareTimelineNewToolbarView,_aiRegulationView=SOUGCBaseUI.AIGCRegulationView,_bgTopImageView=UIImageView,_longPressGuide=UIImageView,_layout=SOSquareTimelineLayout,_delegate=SoulSquareMainRecommandViewController,_topLineView=UIView,_topBackGroundView=UIImageView,_bottomBackGroundView=UIImageView,_longGesture=UILongPressGestureRecognizer,_backgroundTap=UITapGestureRecognizer,_relationLine=UIView
+[12:28:56]     class _TtCV10Foundation3URL21UnicodeLookalikeTable → 
+[12:28:56]     class PXSampleAlbumLikeInboxModel → 
+[12:28:56]     class EFSQLLikeEscapedExpression → 
+[12:28:56]     class SOCRRoomDislikeSubLabelMap → 
+[12:28:56]     class SOCRRoomDislikeRecord → 
+[12:28:56]     class SOChatRoomListCardDislikeModel → 
+[12:28:56]     class SoulRoomCommon.SOCPLikePartyManager → likeClkedBlk,setLikeClkedBlk:
+[12:28:56]     class SOPCSuperlikeModel → 
+[12:28:56]     class SOPCSuperLikeMsgModel → 
+[12:28:56]     class SOPCSuperLikeContent → 
+[12:28:56]     class SOPCSuperlikeCache → storeSuperlike:msgId:timeStamp:,superlikeCancelPinTop:,superlikeShouldPinTop:,superlikeWithSessionId:
+[12:28:56]     class SODislikeEntriesModel → 
+[12:28:56]     class SoulClubParty.SORoomSettingDislikeFeedbackContext → 
+[12:28:56]     class SoulChatModule.SOCPUseRelationshipMayLikeUserModel → 
+[12:28:56]     class SOAlertLikedTopModel → 
+[12:28:56]     class SODeepSeekMessageDislikeReasonModel → 
+[12:28:56]     class SOPostModuleService.SOPostLikeLottieConfig → disLike,disLikeNightPng,likePng,disLikeNight,disLikePng,doubleLike,likeGuide,likeGuideNight
+[12:28:56]     class SOPostModuleService.SOLikeConfigManage → 
+[12:28:56]     class SOHomePageLikeTabViewModel → 
+[12:28:56]     class SOHomePageLikeTabRequest → 
+[12:28:58]     策略 tapEnded 无变化（cy=467）
+[12:28:58] 点赞✓ y=467 计数 108→109 红心=0→0 方式=likeWithAnimation:YES（共1条）
+[12:29:01] ✓ y=467 2.2s 后计数仍为 109（服务端已接受）
+[12:29:02] 翻屏 off=-64→470 目标=470 控件=UITableView
+[12:29:02] 第2屏 可用点赞=1（控件数=3 off=470）
+[12:29:04]     策略 tapEnded 无变化（cy=673）
+[12:29:05] 点赞✓ y=673 计数 17→18 红心=0→0 方式=likeWithAnimation:YES（共2条）
+[12:29:07] ✓ y=673 2.2s 后计数仍为 18（服务端已接受）
+[12:29:09] 翻屏 off=470→1003 目标=1003 控件=UITableView
+[12:29:09] 第3屏 可用点赞=2（控件数=5 off=1003）
+[12:29:11]     策略 tapEnded 无变化（cy=1117）
+[12:29:11] 点赞✓ y=1117 计数 4→5 红心=0→0 方式=likeWithAnimation:YES（共3条）
+[12:29:13] 已请求停止自动点赞
+[12:29:13]     策略 tapEnded 无变化（cy=1371）
+[12:29:13] 点击无变化 cy=1371 计数 2→2 红心=0→0 方式=tapEnded
+[12:29:14] 自动点赞结束，共点赞 3 条
