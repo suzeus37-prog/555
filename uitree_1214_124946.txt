@@ -1,0 +1,52 @@
+=== SoulLike LOG v0.20 ===
+[12:48:56] === SoulLike v0.20 载入 ===
+[12:48:56] 卡密：未设置 → 先打开 SoulLike3 输入卡密，再来点『自动点赞』
+[12:48:56] bundle=com.soulapp.cn pid=8120
+[12:48:58] SoulLike 注入成功，面板已显示
+[12:48:58] iPhone18,2 / iOS 27.2 / uid=501
+bundle=com.soulapp.cn
+home=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D
+可写/var/mobile/Library=0  可读应用容器=0
+权限 hid派发=0 hid监听=0 渲染服务=0 无沙盒=0 无障碍=0
+日志: /var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SoulLike/soullike.log
+[12:49:04] 从 SoulLike3 取到卡密，开始验证…
+[12:49:04] 卡密通过：天卡 到期 12-15 10:51
+[12:49:04] 自动点赞开始 sender=0x8000000000000000
+[12:49:04] 第1屏 可用点赞=2（控件数=3 off=-64）
+[12:49:04]   目标 x=225 y=560 cy=484 文字=30 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[12:49:04]     ivars item=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:49:04]     up0 SOInteractionLikeItemView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction: ivars=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:49:04]     up1 SOInteractionSquareComponentView 方法=like ivars=-
+[12:49:04]     up2 SOSquareTimelineNewToolbarView 方法=toolDataForLike,likeView,setLikeView:,like ivars=_cell=SOSquareTimelineCell,_toolBarComponentView=SOInteractionSquareComponentView,_timeLineLayout=SOSquareTimelineLayout
+[12:49:04]     up3 UITableViewCellContentView 方法=- ivars=-
+[12:49:04]     cell=SOSquareTimelineCell ivars=_profileView=SOSquareTimelineProfileView,_topNewProfileView=SOPostCommonTopProfileView,_userListView=SATagSquareUserListView,_textView=SOSquareTimelineTextView,_toolCoverBtn=UIButton,_toolBarNewView=SOSquareTimelineNewToolbarView,_aiRegulationView=SOUGCBaseUI.AIGCRegulationView,_bgTopImageView=UIImageView,_longPressGuide=UIImageView,_layout=SOSquareTimelineLayout,_delegate=SoulSquareMainRecommandViewController,_topLineView=UIView,_topBackGroundView=UIImageView,_bottomBackGroundView=UIImageView,_longGesture=UILongPressGestureRecognizer,_backgroundTap=UITapGestureRecognizer,_relationLine=UIView
+[12:49:04]     toolbar=SOSquareTimelineNewToolbarView 响应like=1 响应toolDataForLike=1
+[12:49:04]     postAsync 签名=v @ : @ B @ @
+[12:49:04]     toolDataForLike → SOInteractionModuleComponentData ivars=_post=SOPost,_tapBlock=__NSMallocBlock__,_longPressBlock=__NSMallocBlock__
+[12:49:04]     delegate=SoulSquareMainRecommandViewController 方法=eventTracking_postReeditClicked,cell:didClickImageAtIndex:,cell:didClickVideoAtIndex:,cellDidClick:,highlightMomentCardCellDidTapAvatar:layout:,highlightMomentCardCellDidTapContent:layout:,highlightMomentCardCellDidTapJoin:layout:,highlightMomentCardCellDidTapMedia:layout:,highlightMomentCardCellDidTapNickName:layout:,openGameCard:layout:clickPosition:
+[12:49:04]     layout=SOSquareTimelineLayout ivars=_post=SOPost,_inlineSearchSession=SOInlineSearchPageSession,_config=SOUGCBaseUI.SOSquarePostCellConfig,_profileLayout=SOSquareTimeLineProfileViewLayout,_profileNewLayout=SOPostCommonTopProfileViewLayout,_mixtureAudioLayout=SOSquareAVMixtureViewLayout,_answerViewLayout=SOSquareTimelineAnswerViewLayout,_textViewLayout=SOSquareTimelineTextViewLayout,_aiRegulationLayout=SOUGCBaseUI.AIGCRegulationViewLayout,_chatConfigLayout=SOSquareRecommadConfigViewLayout,_riskContainerLayout=SORiskWarningContainerLayout,_topLayout=SOSquareTopViewLayout,_gudieTopViewLayout=SOSquareGudieTopViewLayout,_questionAnswerLayout=SOQuestionAnswerCardContainerLayout
+[12:49:04]   目标 x=225 y=360 cy=284 文字=45 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[12:49:04]     ivars item=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:49:04]     up0 SOInteractionLikeItemView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction: ivars=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:49:04]     up1 SOInteractionSquareComponentView 方法=like ivars=-
+[12:49:04]     up2 SOSquareTimelineNewToolbarView 方法=toolDataForLike,likeView,setLikeView:,like ivars=_cell=SOSquareTimelineCell,_toolBarComponentView=SOInteractionSquareComponentView,_timeLineLayout=SOSquareTimelineLayout
+[12:49:04]     up3 UITableViewCellContentView 方法=- ivars=-
+[12:49:04]     cell=SOSquareTimelineCell ivars=_profileView=SOSquareTimelineProfileView,_topNewProfileView=SOPostCommonTopProfileView,_userListView=SATagSquareUserListView,_mediaView=SOSquareTimelinePicsView,_textView=SOSquareTimelineTextView,_locationView=SOPostLocationStackView,_toolCoverBtn=UIButton,_toolBarNewView=SOSquareTimelineNewToolbarView,_aiRegulationView=SOUGCBaseUI.AIGCRegulationView,_bgTopImageView=UIImageView,_longPressGuide=UIImageView,_layout=SOSquareTimelineLayout,_delegate=SoulSquareMainRecommandViewController,_topLineView=UIView,_topBackGroundView=UIImageView,_bottomBackGroundView=UIImageView,_longGesture=UILongPressGestureRecognizer,_backgroundTap=UITapGestureRecognizer,_relationLine=UIView
+[12:49:04]     toolbar=SOSquareTimelineNewToolbarView 响应like=1 响应toolDataForLike=1
+[12:49:04]     postAsync 签名=v @ : @ B @ @
+[12:49:04]     toolDataForLike → SOInteractionModuleComponentData ivars=_post=SOPost,_tapBlock=__NSMallocBlock__,_longPressBlock=__NSMallocBlock__
+[12:49:04]     delegate=SoulSquareMainRecommandViewController 方法=eventTracking_postReeditClicked,cell:didClickImageAtIndex:,cell:didClickVideoAtIndex:,cellDidClick:,highlightMomentCardCellDidTapAvatar:layout:,highlightMomentCardCellDidTapContent:layout:,highlightMomentCardCellDidTapJoin:layout:,highlightMomentCardCellDidTapMedia:layout:,highlightMomentCardCellDidTapNickName:layout:,openGameCard:layout:clickPosition:
+[12:49:04]     layout=SOSquareTimelineLayout ivars=_post=SOPost,_inlineSearchSession=SOInlineSearchPageSession,_config=SOUGCBaseUI.SOSquarePostCellConfig,_profileLayout=SOSquareTimeLineProfileViewLayout,_profileNewLayout=SOPostCommonTopProfileViewLayout,_mixtureAudioLayout=SOSquareAVMixtureViewLayout,_mediaPicsViewLayout=SOPostModuleService.SOSquarePicsStackLayout,_answerViewLayout=SOSquareTimelineAnswerViewLayout,_textViewLayout=SOSquareTimelineTextViewLayout,_aiRegulationLayout=SOUGCBaseUI.AIGCRegulationViewLayout,_chatConfigLayout=SOSquareRecommadConfigViewLayout,_riskContainerLayout=SORiskWarningContainerLayout,_locationTextLayout=YYTextLayout,_topLayout=SOSquareTopViewLayout
+[12:49:06]     策略 callTapActionBlock 无变化（cy=284）
+[12:49:07]     策略 postAsync(自动填参) 无变化（cy=284）
+[12:49:09]     策略 postAsync(自动填参) 无变化（cy=284）
+[12:49:10] 点赞✓ y=284 计数 45→46 红心=0→0 方式=toolbar.like（共1条）
+[12:49:12] ✓ y=284 2.2s 后计数仍为 46（服务端已接受）
+[12:49:14]     策略 callTapActionBlock 无变化（cy=484）
+[12:49:16]     策略 postAsync(自动填参) 无变化（cy=484）
+[12:49:18]     策略 postAsync(自动填参) 无变化（cy=484）
+[12:49:19] 点赞✓ y=484 计数 30→31 红心=0→0 方式=toolbar.like（共2条）
+[12:49:21] ✓ y=484 2.2s 后计数仍为 31（服务端已接受）
+[12:49:22] 已请求停止自动点赞
+[12:49:22] 翻屏 off=-64→470 目标=470 控件=UITableView
+[12:49:22] 自动点赞结束，共点赞 2 条
