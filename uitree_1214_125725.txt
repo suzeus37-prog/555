@@ -1,0 +1,55 @@
+=== SoulLike LOG v0.22 ===
+[12:56:32] === SoulLike v0.22 载入 ===
+[12:56:32] 卡密：未设置 → 先打开 SoulLike3 输入卡密，再来点『自动点赞』
+[12:56:32] bundle=com.soulapp.cn pid=9766
+[12:56:34] SoulLike 注入成功，面板已显示
+[12:56:34] iPhone18,2 / iOS 27.2 / uid=501
+bundle=com.soulapp.cn
+home=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D
+可写/var/mobile/Library=0  可读应用容器=0
+权限 hid派发=0 hid监听=0 渲染服务=0 无沙盒=0 无障碍=0
+日志: /var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SoulLike/soullike.log
+[12:56:38] 从 SoulLike3 取到卡密，开始验证…
+[12:56:38] 卡密通过：天卡 到期 12-15 10:51
+[12:56:38] 自动点赞开始 sender=0x8000000000000000
+[12:56:38] 第1屏 可用点赞=1（控件数=2 off=-64）
+[12:56:38]   目标 x=225 y=591 cy=515 文字=点赞 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[12:56:38]     ivars item=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:56:38]     up0 SOInteractionLikeItemView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction: ivars=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:56:38]     up1 SOInteractionSquareComponentView 方法=like ivars=-
+[12:56:38]     up2 SOSquareTimelineNewToolbarView 方法=toolDataForLike,likeView,setLikeView:,like ivars=_cell=SOSquareTimelineCell,_toolBarComponentView=SOInteractionSquareComponentView,_timeLineLayout=SOSquareTimelineLayout
+[12:56:38]     up3 UITableViewCellContentView 方法=- ivars=-
+[12:56:38]     cell=SOSquareTimelineCell ivars=_profileView=SOSquareTimelineProfileView,_topNewProfileView=SOPostCommonTopProfileView,_userListView=SATagSquareUserListView,_mediaView=SOSquareTimelinePicsView,_textView=SOSquareTimelineTextView,_locationView=SOPostLocationStackView,_toolCoverBtn=UIButton,_toolBarNewView=SOSquareTimelineNewToolbarView,_aiRegulationView=SOUGCBaseUI.AIGCRegulationView,_bgTopImageView=UIImageView,_longPressGuide=UIImageView,_layout=SOSquareTimelineLayout,_delegate=SoulSquareMainRecommandViewController,_topLineView=UIView,_topBackGroundView=UIImageView,_bottomBackGroundView=UIImageView,_longGesture=UILongPressGestureRecognizer,_backgroundTap=UITapGestureRecognizer,_relationLine=UIView
+[12:56:38]     toolbar=SOSquareTimelineNewToolbarView 响应like=1 响应toolDataForLike=1
+[12:56:38]     postAsync 签名=v @ : @ B @ @
+[12:56:38]     toolDataForLike → SOInteractionModuleComponentData ivars=_post=SOPost,_tapBlock=__NSMallocBlock__,_longPressBlock=__NSMallocBlock__
+[12:56:38]     delegate=SoulSquareMainRecommandViewController 方法=eventTracking_postReeditClicked,cell:didClickImageAtIndex:,cell:didClickVideoAtIndex:,cellDidClick:,highlightMomentCardCellDidTapAvatar:layout:,highlightMomentCardCellDidTapContent:layout:,highlightMomentCardCellDidTapJoin:layout:,highlightMomentCardCellDidTapMedia:layout:,highlightMomentCardCellDidTapNickName:layout:,openGameCard:layout:clickPosition:
+[12:56:38]     layout=SOSquareTimelineLayout ivars=_post=SOPost,_inlineSearchSession=SOInlineSearchPageSession,_config=SOUGCBaseUI.SOSquarePostCellConfig,_profileLayout=SOSquareTimeLineProfileViewLayout,_profileNewLayout=SOPostCommonTopProfileViewLayout,_mixtureAudioLayout=SOSquareAVMixtureViewLayout,_mediaPicsViewLayout=SOPostModuleService.SOSquarePicsStackLayout,_answerViewLayout=SOSquareTimelineAnswerViewLayout,_textViewLayout=SOSquareTimelineTextViewLayout,_aiRegulationLayout=SOUGCBaseUI.AIGCRegulationViewLayout,_chatConfigLayout=SOSquareRecommadConfigViewLayout,_riskContainerLayout=SORiskWarningContainerLayout,_locationTextLayout=YYTextLayout,_topLayout=SOSquareTopViewLayout
+[12:56:38]     post=SOPost 字段=_related:B,_recentChatUser:B,_authorOnline:B,_showAiCommentFlag:B,_aiRecFirstCommentFlag:B,_userFeedSendEmojiSuccess:B,_userFeedAutoPlayEnable:B,_userFeedPrivateChatIgnorePost:B,_spoilerDissipated:B,_imageFogDissipated:B,_aigcCommentInputActive:B,_firstCommentGuideInputShown:B,_firstCommentGuideInputActive:B,_firstCommentGuideSuppressCloseHint:B,_isPrivateChatEnable:B,_imageFeedCellClearState:B,_isShowHighQualityLabelGuide:B,_authorFollowMe:B,_showNoRelation:B,_voteCanPublish:B,_mutual:B,_autoQuality:B,_isFold:B,_isFoldEnable:B,_isGif:B,_isLocalModel:B
+[12:56:38]     svc PXStoryRecipeManager 实例=_updateProducersLikelyToKeepUp,setProducersLikelyToKeepUp:,_invalidateProducersLikelyToKeepUp,producersLikelyToKeepUp 类=
+[12:56:38]     svc SOCRRoomFeedBackManager 实例=calculateDisLikeBoradLayout: 类=
+[12:56:38]     svc SoulRoomCommon.SOCPLikePartyManager 实例=likeClkedBlk,setLikeClkedBlk: 类=+likePartyWithRoomId:likeNum:joinUniqueCode:recPageId:success:failure:
+[12:56:38]     svc SORoomRecommondFeedbackManager 实例= 类=+dislikeKeyWithRoom:,+handleSubmitFeedbackClick:liked:scene:roomInfo:ext:ids:,+handleSubmitFeedbackClick:liked:scene:roomInfo:ext:ids:completion:,+hasShowDislikeForRoom:
+[12:56:38]     svc SOPrivateChatIMManager 实例=_clearSuperlikePinTopWhenMatched: 类=
+[12:56:38]     svc SOClubPartyEnvManager 实例=musicLike 类=
+[12:56:38]     svc SoulChatModule.SOCPFloatPartyManager 实例=floatBallViewLikeBtnClick:button: 类=
+[12:56:38]     svc SOFunctionSwitchManager 实例=dislikeClked,dislikeClkedFromVideoFeed:,functionSwitchVMCanShowDislikeEntrance:,reportDislikeEntranceClked,reportDislikeItemClked:optionID:,reportV2DislikeOptionTypes:feedbackModel: 类=
+[12:56:38]     svc TurtleSoupManager 实例=switchCliked 类=
+[12:56:38]     svc SoulBussinessKit.SOAIGCCommentInputManager 实例=deferShareAnimationUntilPostLikeAIGCResolvesOn:routerType:hostViewController:,hideForCommentLike:,hideForPostLike:,shouldHandleAIGCPostLikeInTimelineSceneWithRouterType:hostViewController:,shouldShowForCommentLikeInPostDetailWithComment:isNewlyLiked:,shouldShowForNoticeCommentLikeOn:isNewlyLiked: 类=+isAIGCPostLikeInlineEnabled
+[12:56:38]     svc SOMusicPlayerOptManager 实例=musicControlInfoViewDelegate_Like:model:type:callback: 类=
+[12:56:38]     svc SOPostModuleService.SOSquareRecCardCellManage 实例= 类=+callerDislikeParamsWithParams:withPost:reportSuccess:,+recCardDisLikeWithPost:reportSuccess:
+[12:56:38]     svc SOPostModuleService.SOSquarePushUserRequest 实例= 类=+userHomePageLikeWithIsLike:userIdEcpt:completion:
+[12:56:38]     svc SOPostModuleService.SOPostLikeLottieConfig 实例=disLike,disLikeNightPng,likePng,disLikeNight,disLikePng,doubleLike 类=
+[12:56:38]     svc SAPostManager 实例=post:isLike:withPrams:success:failuer:,superPraiseRequestPost:likeType:likeStatus:success:failuer: 类=
+[12:56:38]     SAPostManager 实例=SAPostManager 签名=v @ : @ B @ @? @?
+[12:56:39] 点击无变化 cy=515 计数 点赞→点赞 红心=0→0 方式=SAPostManager
+[12:56:41] 翻屏 off=-64→470 目标=470 控件=UITableView
+[12:56:41] 第2屏 可用点赞=2（控件数=4 off=470）
+[12:56:41] 点击无变化 cy=739 计数 3→3 红心=0→0 方式=SAPostManager
+[12:56:42] 点击无变化 cy=1045 计数 36→36 红心=0→0 方式=SAPostManager
+[12:56:44] 翻屏 off=470→1003 目标=1003 控件=UITableView
+[12:56:44] 第3屏 可用点赞=1（控件数=5 off=1003）
+[12:56:44] 点击无变化 cy=1275 计数 134→134 红心=0→0 方式=SAPostManager
+[12:56:46] 已请求停止自动点赞
+[12:56:46] 翻屏 off=1003→1536 目标=1537 控件=UITableView
+[12:56:46] 自动点赞结束，共点赞 0 条
