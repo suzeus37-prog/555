@@ -1,0 +1,31 @@
+=== SoulLike LOG v0.18 ===
+[12:40:35] === SoulLike v0.18 载入 ===
+[12:40:35] 卡密：未设置 → 先打开 SoulLike3 输入卡密，再来点『自动点赞』
+[12:40:35] bundle=com.soulapp.cn pid=6314
+[12:40:37] SoulLike 注入成功，面板已显示
+[12:40:37] iPhone18,2 / iOS 27.2 / uid=501
+bundle=com.soulapp.cn
+home=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D
+可写/var/mobile/Library=0  可读应用容器=0
+权限 hid派发=0 hid监听=0 渲染服务=0 无沙盒=0 无障碍=0
+日志: /var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SoulLike/soullike.log
+[12:40:58] 从 SoulLike3 取到卡密，开始验证…
+[12:40:59] 卡密通过：天卡 到期 12-15 10:51
+[12:40:59] 自动点赞开始 sender=0x8000000000000000
+[12:40:59] 第1屏 可用点赞=1（控件数=2 off=-64）
+[12:40:59]   目标 x=225 y=489 cy=413 文字=14 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[12:40:59]     ivars item=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:40:59]     up0 SOInteractionLikeItemView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction: ivars=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[12:40:59]     up1 SOInteractionSquareComponentView 方法=like ivars=-
+[12:40:59]     up2 SOSquareTimelineNewToolbarView 方法=toolDataForLike,likeView,setLikeView:,like ivars=_cell=SOSquareTimelineCell,_toolBarComponentView=SOInteractionSquareComponentView,_timeLineLayout=SOSquareTimelineLayout
+[12:40:59]     up3 UITableViewCellContentView 方法=- ivars=-
+[12:40:59]     cell=SOSquareTimelineCell ivars=_profileView=SOSquareTimelineProfileView,_topNewProfileView=SOPostCommonTopProfileView,_userListView=SATagSquareUserListView,_mediaView=SOSquareTimelinePicsView,_textView=SOSquareTimelineTextView,_toolCoverBtn=UIButton,_toolBarNewView=SOSquareTimelineNewToolbarView,_aiRegulationView=SOUGCBaseUI.AIGCRegulationView,_bgTopImageView=UIImageView,_longPressGuide=UIImageView,_layout=SOSquareTimelineLayout,_delegate=SoulSquareMainRecommandViewController,_topLineView=UIView,_topBackGroundView=UIImageView,_bottomBackGroundView=UIImageView,_longGesture=UILongPressGestureRecognizer,_backgroundTap=UITapGestureRecognizer,_relationLine=UIView
+[12:40:59] 点赞✓ y=413 计数 14→15 红心=0→0 方式=toolbar.like（共1条）
+[12:41:02] ✓ y=413 2.2s 后计数仍为 15（服务端已接受）
+[12:41:03] 翻屏 off=-64→470 目标=470 控件=UITableView
+[12:41:03] 第2屏 可用点赞=2（控件数=4 off=470）
+[12:41:04] 点赞✓ y=649 计数 1→2 红心=0→0 方式=toolbar.like（共2条）
+[12:41:06] ✓ y=649 2.2s 后计数仍为 2（服务端已接受）
+[12:41:07] 点赞✓ y=909 计数 2→3 红心=0→0 方式=toolbar.like（共3条）
+[12:41:07] 已请求停止自动点赞
+[12:41:08] 自动点赞结束，共点赞 3 条
