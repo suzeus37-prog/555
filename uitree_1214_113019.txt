@@ -1,0 +1,37 @@
+=== SoulLike LOG v0.15 ===
+[11:29:37] === SoulLike v0.15 载入 ===
+[11:29:37] 卡密：未设置 → 先打开 SoulLike3 输入卡密，再来点『自动点赞』
+[11:29:37] bundle=com.soulapp.cn pid=94653
+[11:29:38] 回到前台，重试显示面板
+[11:29:38] SoulLike 注入成功，面板已显示
+[11:29:38] iPhone17,2 / iOS 26.5.2 / uid=501
+bundle=com.soulapp.cn
+home=/var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D
+可写/var/mobile/Library=0  可读应用容器=0
+权限 hid派发=0 hid监听=0 渲染服务=0 无沙盒=0 无障碍=0
+日志: /var/mobile/Containers/Data/Application/8E3E3A78-19C8-44C8-ADC6-0A6C7948342D/Documents/SoulLike/soullike.log
+[11:29:43] 从 SoulLike3 取到卡密，开始验证…
+[11:29:43] 卡密通过：天卡 到期 12-15 10:51
+[11:29:43] 自动点赞开始 sender=0x8000000000000000
+[11:29:43] 第1屏 可用点赞=1（控件数=2 off=-64）
+[11:29:43]   目标 x=225 y=254 cy=178 文字=14 已赞=0 控件=0 手势=1 链=SOInteractionLikeItemView<SOInteractionSquareComponentView<SOSquareTimelineNewToolbarView<UITableViewCellContentView 方法=callTapActionBlock,likeIconImageView,likeWithAnimation:,postAsync:isLike:type:post:,postLikeChangeFailureNotification:,postLikeChangeNotification:,setLikeIconImageView:,setLottieViewWithConfig:isLike:complete:,syncLikeIcon,tapGestureAction:
+[11:29:43]     ivars item=_likeIconImageView=UIImageView,_aniamtionContainerView=UITableViewCellContentView,_textPlaceholder=__NSCFConstantString,_iconView=LOTAnimationView
+[11:29:43]     ivars cell(UITableViewCellContentView)=-
+[11:29:45] 点击无变化 cy=178 计数 14→14 红心=0→0 方式=tapGestureAction(state=3)
+[11:29:47] 翻屏 off=-64→470 目标=470 控件=UITableView
+[11:29:47] 第2屏 可用点赞=1（控件数=3 off=470）
+[11:29:48] 点击无变化 cy=592 计数 29→29 红心=0→0 方式=tapGestureAction(state=3)
+[11:29:50] 翻屏 off=470→1003 目标=1003 控件=UITableView
+[11:29:50] 第3屏 可用点赞=2（控件数=4 off=1003）
+[11:29:52] 点击无变化 cy=1162 计数 11→11 红心=0→0 方式=tapGestureAction(state=3)
+[11:29:53] 点击无变化 cy=1543 计数 31→31 红心=0→0 方式=tapGestureAction(state=3)
+[11:29:55] 翻屏 off=1003→1536 目标=1537 控件=UITableView
+[11:29:55] 第4屏 可用点赞=1（控件数=4 off=1536）
+[11:29:56] 已请求停止自动点赞
+[11:29:57] 点击无变化 cy=1749 计数 67→67 红心=0→0 方式=tapGestureAction(state=3)
+[11:29:57] 自动点赞停止：连续5次点击无任何变化
+[11:29:57] 自动点赞结束，共点赞 0 条
+[11:29:58] 正在把日志发给 App（切到 SoulLike3 点『上传UI树』）
+[11:29:59] 正在把日志发给 App（切到 SoulLike3 点『上传UI树』）
+[11:29:59] 正在把日志发给 App（切到 SoulLike3 点『上传UI树』）
+[11:30:00] 正在把日志发给 App（切到 SoulLike3 点『上传UI树』）
