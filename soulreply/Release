@@ -3,6 +3,12 @@ Label: SoulReply
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64e
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: SoulReply local repo
+MD5Sum:
+  383 Packages
+  284 Packages.gz
+SHA256:
+  383 Packages
+  284 Packages.gz
