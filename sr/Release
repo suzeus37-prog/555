@@ -1,0 +1,14 @@
+Origin: SoulReply
+Label: SoulReply
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: SoulReply local repo
+MD5Sum:
+ dcde5135ae26aee87a9366ffdb3d5bb5 380 Packages
+ be70115a064614239c9eaabc14d00695 283 Packages.gz
+SHA256:
+ f75e8f7e6c230a6d55e11eb184241d24c8d3ffc81aeb3e17ab9940ae1c3a4545 380 Packages
+ 19b9ccf84357c56121b45a61e8e7ca27135dd10ecf2bddffd3d2e8bbdb02cbb1 283 Packages.gz
