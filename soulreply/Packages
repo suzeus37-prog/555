@@ -1,0 +1,13 @@
+Package: com.soulauto.soulreply
+Name: SoulReply
+Version: 0.1.2
+Architecture: iphoneos-arm64e
+Description: SoulReply tweak for Soul (voice/auto reply)
+Maintainer: soulauto
+Author: soulauto
+Section: Tweaks
+Installed-Size: 270
+Filename: ./SoulReply_0.1.2.deb
+Size: 83770
+MD5sum: 27c84cb4f2db9661f0a9f73a0c8dce4d
+SHA256: 87725db566dfb90a35cac44f500e1eb32dd56291dc74017ba714256f29c02d9b
