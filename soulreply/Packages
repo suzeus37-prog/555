@@ -1,28 +1,28 @@
 Package: com.soulauto.soulreply
 Name: SoulReply
-Version: 0.1.2
+Version: 0.1.4
 Architecture: iphoneos-arm64e
-Description: SoulReply tweak for Soul (voice/auto reply)
+Description: SoulReply tweak (Soul voice/auto reply)
 Maintainer: soulauto
 Author: soulauto
 Section: Tweaks
-Installed-Size: 270
-Filename: ./SoulReply_0.1.2.deb
-Size: 83770
-MD5sum: 27c84cb4f2db9661f0a9f73a0c8dce4d
-SHA256: 87725db566dfb90a35cac44f500e1eb32dd56291dc74017ba714256f29c02d9b
+Installed-Size: 600
+Filename: ./SoulReply_0.1.4.deb
+Size: 171134
+MD5sum: 119ad1d2e3a59423eeb037fee4eec0ea
+SHA256: 3b511a66e8ca49337c73c75b6ea2a519ad5543ad3de16bf804e0272136daea6b
 
 Package: com.soulauto.soulreply
 Name: SoulReply
-Version: 0.1.2-1
+Version: 0.1.4-1
 Architecture: iphoneos-arm64
-Description: SoulReply tweak for Soul (voice/auto reply)
+Description: SoulReply tweak (Soul voice/auto reply)
 Maintainer: soulauto
 Author: soulauto
 Section: Tweaks
-Installed-Size: 270
-Filename: ./SoulReply_0.1.2_arm64.deb
-Size: 83766
-MD5sum: f2e1d18a02bd19ab0a23f50137ec72f4
-SHA256: 793f7186b9f9f6d1dad0b4735952dadb143d81714798c210e579f21330ae39d1
+Installed-Size: 600
+Filename: ./SoulReply_0.1.4_arm64.deb
+Size: 171140
+MD5sum: 80c00073ba37a2c10231eb240d0977bd
+SHA256: cbf33324f0becb309234c9bc11f2035dd4f5fe5e83dfabdabf0bc90467a03b72
 
